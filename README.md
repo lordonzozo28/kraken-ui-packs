@@ -19,10 +19,10 @@ other people plug into the same places.
 | Pack | What you get |
 |---|---|
 | [bands](packs/bands/PACK.md) | Per-job button strips: pages of action tiles with recasts, TP fill, skillchain closers, magic burst nodules |
-| gear-builder (in progress) | Gear sets and rules you edit on the phone, run by one generic gear engine |
-| everyday-pages (in progress) | Native pages for the everyday game windows: items, magic, travel, progress, chat |
-| touch-controls (in progress) | Pad, sticks, target and camera gestures, controller mapping |
-| native-sign-in (in progress) | Signing in to the official service from inside the app, safely |
+| [gear-builder](packs/gear-builder/PACK.md) | Gear sets and rules you edit on the phone, run by one generic gear engine |
+| [everyday-pages](packs/everyday-pages/PACK.md) | Native pages for the everyday game windows: items, magic, travel, progress, chat |
+| [touch-controls](packs/touch-controls/PACK.md) | Pad, sticks, target and camera gestures, controller mapping |
+| [native-sign-in](packs/native-sign-in/PACK.md) | Signing in to the official service from inside the app, safely |
 
 ## Writing your own pack
 
