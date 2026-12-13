@@ -1,6 +1,6 @@
-# KrakenUI prompt packs
+# Kraken UI prompt packs
 
-Instruction sets, not code. Each pack describes one feature of KrakenUI, a touch-first mobile UI that
+Instruction sets, not code. Each pack describes one feature of Kraken UI, a touch-first mobile UI that
 runs on [XI on Anything](https://github.com/ff-on-anything/xi-on-anything), well enough that your own AI
 coding assistant can build it in your own checkout. You keep the code it writes.
 
@@ -41,4 +41,4 @@ where each step can be tested on its own, and acceptance checks a person can run
 - **Headless first.** Every pack's checks run against a fake game in the addon test host before
   anything runs in the live game.
 
-MIT licensed, like XI on Anything.
+By Lord Onzozo. MIT licensed, like XI on Anything.

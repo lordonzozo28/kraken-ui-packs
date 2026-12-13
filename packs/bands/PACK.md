@@ -97,7 +97,7 @@ These are the rules a player notices. Keep them unless you have a reason.
 
 ## 3. Hooks (where it plugs in)
 
-| Need | Upstream | KrakenUI | Fallback without KrakenUI |
+| Need | Upstream | Kraken UI | Fallback without Kraken UI |
 |---|---|---|---|
 | Draw the band | ImGui draw list in `d3d_present` | `xi.panel.page(name, draw_fn, 5)`, `xi.panel.remove(name)` | An ImGui window docked to the bottom of the screen, resizable |
 | Is my page shown | n/a | `xi.panel.current()` | Always yes |

@@ -1,14 +1,14 @@
-# The KrakenUI extension kit
+# The Kraken UI extension kit
 
-Read this before any pack. It describes where a KrakenUI feature plugs in, so features built from
+Read this before any pack. It describes where a Kraken UI feature plugs in, so features built from
 different packs, by different people, share one screen without fighting over it.
 
-KrakenUI is a layer of Lua addons on XI on Anything's addon host. The host runs Ashita v4 and
+Kraken UI is a layer of Lua addons on XI on Anything's addon host. The host runs Ashita v4 and
 Windower 4 addons unmodified, each in its own LuaJIT state, and draws their ImGui over the game
-(upstream `docs/addons.md`). KrakenUI adds a small native surface for touch screens on top of that.
-Everything below is either **upstream** (in XI on Anything today) or **KrakenUI** (in the KrakenUI
+(upstream `docs/addons.md`). Kraken UI adds a small native surface for touch screens on top of that.
+Everything below is either **upstream** (in XI on Anything today) or **Kraken UI** (in the Kraken UI
 host build). Every pack must still load, and degrade to a plain ImGui window, on an upstream build
-that lacks the KrakenUI calls.
+that lacks the Kraken UI calls.
 
 ## 1. Layers, from the bottom
 
@@ -16,8 +16,8 @@ that lacks the KrakenUI calls.
 |---|---|---|
 | Game | the recompiled client | nothing directly |
 | Addon host (upstream) | Lua states, events, ImGui overlay, input, packets, DAT resources | Ashita v4 API, `xi.*` natives in `host/addons/lua_xi.c`, `host/addons/lua/xi.lua` |
-| Panel host (KrakenUI) | the area of the screen that is not the game picture: who draws there, haptics, safe areas, orientation | `xi.panel.*`, `xi.platform()`, `xi.haptic()` |
-| Shared libraries (KrakenUI) | game reads, the action packet, skillchains, tiles, themes | `require('xi_<name>')` from `addons/libs` |
+| Panel host (Kraken UI) | the area of the screen that is not the game picture: who draws there, haptics, safe areas, orientation | `xi.panel.*`, `xi.platform()`, `xi.haptic()` |
+| Shared libraries (Kraken UI) | game reads, the action packet, skillchains, tiles, themes | `require('xi_<name>')` from `addons/libs` |
 | Features | bands, pages, gear builder | one addon or one library each |
 
 A feature talks only to the layer directly under it, plus the shared libraries. It never reaches into
@@ -25,7 +25,7 @@ another feature's state.
 
 ## 2. Host calls a feature may use
 
-Always guard KrakenUI calls: `if xi and xi.panel and xi.panel.page then ... end`.
+Always guard Kraken UI calls: `if xi and xi.panel and xi.panel.page then ... end`.
 
 **Upstream (always there)**
 
@@ -36,7 +36,7 @@ Always guard KrakenUI calls: `if xi and xi.panel and xi.panel.page then ... end`
 - The headless addon harness: `host64 --addon-harness <script>`. Every pack's tests start here.
 - `/addon prof`: per-addon frame cost. A feature that costs more than 1 ms a frame is a bug.
 
-**KrakenUI (guard these)**
+**Kraken UI (guard these)**
 
 | Call | What it does |
 |---|---|

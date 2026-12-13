@@ -11,7 +11,7 @@ One sentence a player would agree with.
 What a player notices. Layout, states, feedback, refusals.
 
 ## 3. Hooks
-| Need | Upstream | KrakenUI | Fallback without KrakenUI |
+| Need | Upstream | Kraken UI | Fallback without Kraken UI |
 |---|---|---|---|
 
 ## 4. Data it needs
