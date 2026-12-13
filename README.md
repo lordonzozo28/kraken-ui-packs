@@ -42,3 +42,5 @@ where each step can be tested on its own, and acceptance checks a person can run
   anything runs in the live game.
 
 By Lord Onzozo. MIT licensed, like XI on Anything.
+
+If these help you, tips are welcome at [ko-fi.com/lordonzozo](https://ko-fi.com/lordonzozo). Tips only: nothing here is paid or locked.
